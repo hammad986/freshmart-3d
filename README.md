@@ -126,3 +126,7 @@ Backend environment variables:
 - GLTF product models instead of procedural shapes
 - Order status emails, image uploads, pagination
 - Docker compose for one-command boot
+
+---
+
+*Founder of [PaperPlanePDF.me](https://paperplanepdf.me), an advanced PDF editor. Use it for free without signing in; some advanced features require an account, with 10 free OCR/AI uses per day.*
